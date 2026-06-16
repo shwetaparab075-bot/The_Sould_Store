@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Login with The Souled Store</h2>
+
+    <div class="tabs">
+        <button class="active">LOGIN</button>
+        <button>REGISTER</button>
+    </div>
+
+    <div class="login-box">
+
+        <div class="social-login">
+            <button class="social-btn">
+                <i class="fa-brands fa-facebook-f"></i> Facebook
+            </button>
+
+            <button class="social-btn">
+                <i class="fa-brands fa-google"></i> Google
+            </button>
+        </div>
+
+        <div class="or">- OR -</div>
+
+        <input type="text" placeholder="Enter Phone Number">
+
+        <button class="proceed-btn">PROCEED</button>
+
+        <p class="account">
+            New User ? <a href="#">Create Account</a>
+        </p>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#e9e9e9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:620px;
+    background:#fff;
+    padding:40px;
+}
+
+.container h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#444;
+}
+
+.tabs{
+    display:flex;
+    margin-bottom:25px;
+}
+
+.tabs button{
+    flex:1;
+    padding:18px;
+    border:1px solid #ccc;
+    background:#fff;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.tabs .active{
+    background:#0f8080;
+    color:white;
+    border:none;
+}
+
+.login-box{
+    border:1px solid #ccc;
+    padding:40px;
+    text-align:center;
+}
+
+.social-login{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-bottom:35px;
+}
+
+.social-btn{
+    padding:15px 30px;
+    border:1px solid #ccc;
+    background:#fff;
+    border-radius:12px;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.fa-facebook-f{
+    color:#1877f2;
+    margin-right:10px;
+}
+
+.fa-google{
+    color:#db4437;
+    margin-right:10px;
+}
+
+.or{
+    font-size:28px;
+    font-weight:bold;
+    color:#444;
+    margin-bottom:35px;
+}
+
+input{
+    width:100%;
+    padding:18px;
+    border:1px solid #ccc;
+    border-radius:15px;
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.proceed-btn{
+    width:100%;
+    padding:18px;
+    background:#f25353;
+    color:white;
+    border:none;
+    border-radius:15px;
+    font-size:24px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.account{
+    margin-top:35px;
+    font-size:18px;
+}
+
+.account a{
+    color:red;
+}
